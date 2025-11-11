@@ -1,0 +1,20 @@
+cat > data/timezones.json << 'EOF'
+{
+  "kuala lumpur": "Asia/Kuala_Lumpur",
+  "beijing": "Asia/Shanghai",
+  "tokyo": "Asia/Tokyo",
+  "london": "Europe/London",
+  "new york": "America/New_York",
+  "los angeles": "America/Los_Angeles",
+  "paris": "Europe/Paris",
+  "singapore": "Asia/Singapore",
+  "dubai": "Asia/Dubai",
+  "sydney": "Australia/Sydney",
+  "mumbai": "Asia/Kolkata",
+  "bangkok": "Asia/Bangkok",
+  "seoul": "Asia/Seoul",
+  "hong kong": "Asia/Hong_Kong",
+  "manila": "Asia/Manila",
+  "jakarta": "Asia/Jakarta"
+}
+EOF

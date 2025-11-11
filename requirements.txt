@@ -1,0 +1,8 @@
+streamlit
+pytz
+timezonefinder
+geopy
+plotly
+fpdf2
+pandas
+requests
